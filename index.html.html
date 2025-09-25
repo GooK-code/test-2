@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ภาษาอังกฤษ: ตัวอักษรและกลยุทธ์เตรียมสอบ</title>
+    <style>
+        :root {
+            --primary: #e74c3c;
+            --secondary: #3498db;
+            --accent: #2ecc71;
+            --light: #f9f9f9;
+            --dark: #2c3e50;
+            --gray: #95a5a6;
+            --red-light: #ffebee;
+            --blue-light: #e3f2fd;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Sarabun', 'Kanit', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, var(--red-light) 0%, var(--blue-light) 100%);
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 2.5rem 0;
+            text-align: center;
+            border-radius: 0 0 30px 30px;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.95;
+        }
+        
+        .nav-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2.5rem;
+            flex-wrap: wrap;
+            background: white;
+            border-radius: 50px;
+            padding: 8px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+        
+        .tab {
+            padding: 14px 28px;
+            cursor: pointer;
+            border-radius: 50px;
+            transition: all 0.4s ease;
+            font-weight: bold;
+            margin: 0 5px;
+        }
+        
+        .tab.active {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+        }
+        
+        .tab-content {
+            display: none;
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            margin-bottom: 2.5rem;
+        }
+        
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.6s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        h2 {
+            color: var(--primary);
+            margin-bottom: 1.8rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 3px solid var(--primary);
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, #ffeaea 0%, #e3f2fd 100%);
+            border-left: 5px solid var(--primary);
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .alphabet-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .alphabet-table th {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+        
+        .alphabet-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .strategy-card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 1.5rem 0;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.07);
+            border-left: 5px solid var(--secondary);
+        }
+        
+        .tip-box {
+            background: linear-gradient(135deg, #fff3e0 0%, #e8f5e9 100%);
+            border-left: 5px solid #ff9800;
+            padding: 1.8rem;
+            margin: 2rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .mnemonic {
+            background: #f0f7ff;
+            border-radius: 12px;
+            padding: 1.8rem;
+            margin: 1.8rem 0;
+            border: 2px dashed var(--secondary);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2.5rem 0;
+            margin-top: 3rem;
+            color: var(--dark);
+        }
+        
+        @media (max-width: 768px) {
+            .nav-tabs {
+                flex-direction: column;
+            }
+            
+            .tab {
+                margin: 5px 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>ภาษาอังกฤษ: ตัวอักษรและกลยุทธ์เตรียมสอบ</h1>
+            <p class="subtitle">คู่มือครบถ้วนสำหรับผู้เรียนภาษาอังกฤษทุกระดับ</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="nav-tabs">
+            <div class="tab active" data-tab="overview">ภาพรวม</div>
+            <div class="tab" data-tab="alphabet">ตัวอักษร</div>
+            <div class="tab" data-tab="exam-strategy">กลยุทธ์สอบ</div>
+            <div class="tab" data-tab="resources">แหล่งเรียนรู้</div>
+        </div>
+        
+        <div class="tab-content active" id="overview">
+            <h2>ภาพรวมสาระสำคัญ</h2>
+            <div class="highlight-box">
+                <p>เว็บไซต์นี้รวบรวมข้อมูลสำคัญเกี่ยวกับตัวอักษรภาษาอังกฤษและกลยุทธ์การเตรียมตัวสอบ</p>
+            </div>
+            
+            <div class="strategy-card">
+                <h3>ตัวอักษรภาษาอังกฤษ</h3>
+                <ul>
+                    <li>ทั้งหมด 26 ตัว</li>
+                    <li>สระ 5 ตัว: A, E, I, O, U</li>
+                    <li>พยัญชนะ 21 ตัว</li>
+                </ul>
+            </div>
+            
+            <div class="strategy-card">
+                <h3>กลยุทธ์เตรียมสอบ</h3>
+                <ul>
+                    <li>เทคนิค Memologic และ Memolody</li>
+                    <li>กฎไวยากรณ์สำคัญ</li>
+                    <li>เทคนิคการอ่านจับใจความ</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="tab-content" id="alphabet">
+            <h2>ตัวอักษรภาษาอังกฤษ</h2>
+            <table class="alphabet-table">
+                <thead>
+                    <tr>
+                        <th>ตัวอักษร</th>
+                        <th>ชื่อ</th>
+                        <th>เสียง</th>
+                        <th>ตัวอย่าง</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>A a</td>
+                        <td>เอ</td>
+                        <td>แอะ, อะ, อา</td>
+                        <td>Apple, Ant</td>
+                    </tr>
+                    <tr>
+                        <td>B b</td>
+                        <td>บี</td>
+                        <td>เบอะ</td>
+                        <td>Bird, Book</td>
+                    </tr>
+                    <tr>
+                        <td>C c</td>
+                        <td>ซี</td>
+                        <td>เคอะ, สึ</td>
+                        <td>Cat, City</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="tab-content" id="exam-strategy">
+            <h2>กลยุทธ์เตรียมสอบ</h2>
+            <div class="strategy-card">
+                <h3>เทคนิค Memologic</h3>
+                <div class="mnemonic">
+                    <p><strong>Corpulent</strong> = อ้วน</p>
+                    <p>เทคนิค: "คอไปแล้น" เพราะอ้วนจนคอหาย</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="tab-content" id="resources">
+            <h2>แหล่งเรียนรู้เพิ่มเติม</h2>
+            <div class="strategy-card">
+                <h3>เว็บไซต์แนะนำ</h3>
+                <ul>
+                    <li>British Council</li>
+                    <li>BBC Learning English</li>
+                    <li>Duolingo</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>© 2023 คู่มือภาษาอังกฤษ</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.tab');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tabContents.forEach(content => content.classList.remove('active'));
+                    
+                    tab.classList.add('active');
+                    const tabId = tab.getAttribute('data-tab');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
